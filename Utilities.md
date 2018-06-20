@@ -1,4 +1,4 @@
-* `borg-sync-drone-urls`
+## `borg-sync-drone-urls`
 
 Offer to update outdated upstream urls of all drones. See https://github.com/emacscollective/borg/issues/73.
 
